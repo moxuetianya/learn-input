@@ -14,6 +14,7 @@
 | libime | C++ + CMake | ~22k 行 | 活跃（fcitx5 算法库） | `third_party/libime` |
 | fcitx5-chinese-addons | C++ + CMake | ~16k 行 | 非常活跃（拼音/五笔等） | `third_party/fcitx5-chinese-addons` |
 | WowType | Rust + Cargo（fcitx5 插件 + 跨平台 Core） | ~50k 行(.rs) | 非常活跃（新兴 Rust 引擎） | `third_party/wowtype` |
+| qingjian | Rust + Cargo（平台无关 Core + 三平台壳） | ~91k 行(.rs) | 活跃（0.2.x 开发版） | `third_party/qingjian`（实战对象，10 章） |
 | librime (+ 各前端) | C++ + CMake | （未克隆） | 活跃，词库生态繁荣 | — |
 | fcitx5-pinyin-zhwiki 等 | 数据仓库（生成式） | — | 高频更新 | — |
 

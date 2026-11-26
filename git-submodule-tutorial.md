@@ -62,11 +62,15 @@
 - **输入方式全**：全拼、简拼、双拼、纠错、辅码，五笔在路线图中。
 - **文档工程化**：`docs/` 分 design / plan / notes / user 四类，约定「文档写中文、标识符英文」。
 
-> 完整的仓库约定见 `qingjian/CLAUDE.md` 与 `qingjian/docs/contributing.md`。
+> 完整的仓库约定见 `third_party/qingjian/CLAUDE.md` 与 `third_party/qingjian/docs/contributing.md`。
 
 ---
 
 ## 二、场景与目标
+
+> **2026-11 更新**：为统一管理子模块，qingjian 已从仓库根目录迁至
+> `third_party/qingjian`（`git mv` 完成，gitdir 相对路径自动改写）。
+> 本文以下命令是当时根目录布局下的实录，照抄时路径按现状自行对应。
 
 当前目录的真实状态（`git status` 已确认）：
 

@@ -12,7 +12,7 @@
 #   make smoke QJ_DIR=/path/to/qingjian SERVER_BIN=/path/to/qingjian-linux-server
 #   make deploy DEST_HOST=peter@192.168.2.103
 
-QJ_DIR      ?= $(CURDIR)/qingjian
+QJ_DIR      ?= $(CURDIR)/third_party/qingjian
 SERVER_BIN  ?= $(QJ_DIR)/target/release/qingjian-linux-server
 ENGINE_DIR  ?= $(CURDIR)/ibus-qingjian
 DEST_HOST   ?= peter@192.168.2.102

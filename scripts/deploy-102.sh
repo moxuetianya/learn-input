@@ -13,7 +13,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-QJ="${QJ_DIR:-$ROOT/qingjian}"
+QJ="${QJ_DIR:-$ROOT/third_party/qingjian}"
 IBUS_DIR="${ROOT}/ibus-qingjian"
 DEST_HOST="${DEST_HOST:-peter@192.168.2.102}"
 RES_DIR=".local/qingjian/share/qingjian/resources"

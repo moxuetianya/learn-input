@@ -63,9 +63,10 @@ learn-input/
 ├── docs/                                # 教程正文（01–10）
 ├── ibus-qingjian/                       # 实战产出：qingjian 的 IBus 前端（C）+ 协议冒烟测试
 ├── scripts/                             # 实用脚本（词库迁移、102 部署）
-├── qingjian/                            # submodule：青简输入法（Core/词库/译词/云联想；本仓库给它的
-│                                        #   apps/linux/server 打了云联想补丁，见 docs/10 第 3 节）
-└── third_party/                         # 上游源码（浅克隆，供源码走读引用）
+└── third_party/                         # 所有 submodule 统一在此（2026-11 起含实战对象）
+    ├── qingjian/            # 实战对象：青简输入法（Core/词库/译词/云联想；本仓库给它的
+    │                        #   apps/linux/server 打了云联想补丁，见 docs/10 第 3 节；
+    │                        #   Makefile QJ_DIR 与 deploy-102.sh 均指向此处）
     ├── ibus/                 # IBus 框架本体（libibus/daemon/引擎API）
     ├── libpinyin/            # 拼音引擎核心库（词库格式在这）
     ├── ibus-libpinyin/       # IBus 拼音引擎（libpinyin 的 IBus 封装）

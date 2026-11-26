@@ -1,5 +1,5 @@
-[submodule "qingjian"]
-	path = qingjian
+[submodule "third_party/qingjian"]
+	path = third_party/qingjian
 	url = https://github.com/qingjian-team/qingjian
 [submodule "third_party/fcitx5"]
 	path = third_party/fcitx5
