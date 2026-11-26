@@ -1,3 +1,21 @@
 [submodule "qingjian"]
 	path = qingjian
 	url = https://github.com/qingjian-team/qingjian
+[submodule "third_party/fcitx5"]
+	path = third_party/fcitx5
+	url = https://github.com/fcitx/fcitx5
+[submodule "third_party/fcitx5-chinese-addons"]
+	path = third_party/fcitx5-chinese-addons
+	url = https://github.com/fcitx/fcitx5-chinese-addons
+[submodule "third_party/ibus"]
+	path = third_party/ibus
+	url = https://github.com/ibus/ibus
+[submodule "third_party/ibus-libpinyin"]
+	path = third_party/ibus-libpinyin
+	url = https://github.com/libpinyin/ibus-libpinyin
+[submodule "third_party/libime"]
+	path = third_party/libime
+	url = https://github.com/fcitx/libime
+[submodule "third_party/libpinyin"]
+	path = third_party/libpinyin
+	url = https://github.com/libpinyin/libpinyin
