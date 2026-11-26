@@ -19,3 +19,6 @@
 [submodule "third_party/libpinyin"]
 	path = third_party/libpinyin
 	url = https://github.com/libpinyin/libpinyin
+[submodule "third_party/wowtype"]
+	path = third_party/wowtype
+	url = https://github.com/Gloridust/WowType.git

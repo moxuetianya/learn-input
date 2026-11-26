@@ -71,10 +71,11 @@ learn-input/
     ├── ibus-libpinyin/       # IBus 拼音引擎（libpinyin 的 IBus 封装）
     ├── fcitx5/               # Fcitx5 框架本体（addon 架构、各种 frontend）
     ├── fcitx5-chinese-addons/# Fcitx5 中文引擎（拼音/五笔/云拼音等）
-    └── libime/               # Fcitx5 的输入法算法库（词库/解码器在这）
+    ├── libime/               # Fcitx5 的输入法算法库（词库/解码器在这）
+    └── wowtype/              # Rust fcitx5 拼音引擎（整句/神经LM/离线语音；2026-11 增补）
 ```
 
-克隆时的上游 HEAD（均为 2026-09 快照，引用源码时以 `git log -1` 为准）：
+克隆时的上游 HEAD（2026-09 快照；wowtype 为 2026-11 增补。引用源码时以 `git log -1` 为准）：
 
 | 仓库 | 用途 | 教程中主要看 |
 |---|---|---|
@@ -84,6 +85,7 @@ learn-input/
 | fcitx5 | 输入法框架 | `src/frontend/`（5 种前端）、`src/lib/fcitx/`（核心抽象） |
 | fcitx5-chinese-addons | 中文引擎 | `im/pinyin/pinyin.cpp`（引擎与用户词库保存） |
 | libime | 算法库 | `src/libime/pinyin/pinyindictionary.*`、`tools/`（词库工具链） |
+| wowtype | 参考：Rust 新军引擎 | `core/`（Rust 引擎本体）、`fcitx5-addon/`（fcitx5 接入）、`analysis/` |
 
 `scripts/` 目录：
 

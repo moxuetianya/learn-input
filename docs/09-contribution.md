@@ -3,7 +3,7 @@
 > 终章回答你的原始问题："后续我选一个具体的方案，可能参与到维护开源输入法
 > 的项目中"。先给出全景与量化对比，然后给出我的选型建议和一条可执行的上手路径。
 
-## 1. 相关项目全景（以本仓库克隆时点 2026-09 计）
+## 1. 相关项目全景（以本仓库克隆时点 2026-09 计；WowType 为 2026-11 增补）
 
 | 项目 | 语言/构建 | 代码量(实测) | 活跃度 | 在本仓库 |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@
 | fcitx5 | C++ + CMake | ~99k 行 | 非常活跃 | `third_party/fcitx5` |
 | libime | C++ + CMake | ~22k 行 | 活跃（fcitx5 算法库） | `third_party/libime` |
 | fcitx5-chinese-addons | C++ + CMake | ~16k 行 | 非常活跃（拼音/五笔等） | `third_party/fcitx5-chinese-addons` |
+| WowType | Rust + Cargo（fcitx5 插件 + 跨平台 Core） | ~50k 行(.rs) | 非常活跃（新兴 Rust 引擎） | `third_party/wowtype` |
 | librime (+ 各前端) | C++ + CMake | （未克隆） | 活跃，词库生态繁荣 | — |
 | fcitx5-pinyin-zhwiki 等 | 数据仓库（生成式） | — | 高频更新 | — |
 
@@ -24,7 +25,10 @@
   （zhwiki 词库）天然适合"小步快跑"型贡献；
 - **libpinyin** 的引擎算法（ngram、智能拼音）有学术背景，代码注释详尽，
   但外围工具（词库管理）正是它的短板——也是潜在贡献点，只是用户基数
-  决定回报面窄。
+  决定回报面窄；
+- **Rust 新军**（WowType；qingjian 同路线，见 10 章）：fcitx5-addon 壳 +
+  平台无关 Core，Cargo 工具链现代、单仓库覆盖引擎到候选窗全栈，代码量
+  只有 fcitx5 系的一半——L2/L3 练手性价比高，代价是项目年轻、API 演进快。
 
 ## 2. 从源码构建（本机 Debian 13 实操）
 
