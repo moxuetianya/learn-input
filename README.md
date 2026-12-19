@@ -61,7 +61,7 @@ learn-input/
 ├── Makefile                             # 统一构建入口（engine/server/smoke/deploy）
 ├── README.md                            # 本文件
 ├── linux-chinese-pinyin-vim-config.md   # 入门配置笔记（已有）
-├── docs/                                # 教程正文（01–10）
+├── docs/                                # 教程正文（01–11）
 ├── ibus-qingjian/                       # 实战产出：qingjian 的 IBus 前端（C）+ 协议冒烟测试
 ├── scripts/                             # 实用脚本（词库迁移、102 部署）
 └── third_party/                         # 所有 submodule 统一在此（2026-11 起含实战对象）
