@@ -184,3 +184,5 @@ env | grep -E "IM_MODULE|XMODIFIERS"
 - 按键消费顺序表是排障的心智模型。
 
 分层排障工具见：[08-debugging.md](08-debugging.md）
+
+> 逐跳协议、D-Bus 接口签名与实测 trace（含一次 `n i Space → 你` 的完整回放）：见 [11-end-to-end-protocols.md](11-end-to-end-protocols.md)。

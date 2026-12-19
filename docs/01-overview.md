@@ -189,3 +189,5 @@ H: Handlers=sysrq kbd mouse2 event5 rfkill   ← uinput 虚拟设备！
 - 本机三种输入设备驱动 + xremap 虚拟设备是绝佳的活教材。
 
 下一章进入内核：[02-kernel-input.md](02-kernel-input.md)
+
+> 想看这条链路每一跳的精确协议、函数名与实测 trace：见 [11-end-to-end-protocols.md](11-end-to-end-protocols.md)。

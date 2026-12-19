@@ -263,3 +263,5 @@ $ busctl --user monitor 2>/dev/null | grep -E "IBus|Fcitx" &
   wl_keyboard 并不关闭——"键"与"字"双通道并存（§7 分野表）。
 
 下一章正式对比两大框架：[05-ibus-vs-fcitx5.md](05-ibus-vs-fcitx5.md)
+
+> 这些协议在 GNOME Wayland + IBus + zbus 引擎上的逐跳消息序列与实测 trace：见 [11-end-to-end-protocols.md](11-end-to-end-protocols.md)。

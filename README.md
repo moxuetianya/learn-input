@@ -24,6 +24,7 @@
 | 08 | [调试工具箱](docs/08-debugging.md) | 按层组织：evtest → libinput → wev → ibus/fcitx5 日志，常见故障树 | 1, 2 |
 | 09 | [参与开源贡献指南](docs/09-contribution.md) | 项目活跃度、代码规模实测、构建方法、上手路径与方案选择 | 4 |
 | 10 | [实践：ibus-qingjian](docs/10-ibus-qingjian.md) | 完整实战：给 qingjian 写 IBus 前端 + server 接云联想，含踩坑记录与 ibus/fcitx 生态分析 | 2, 4 |
+| 11 | [端到端全链路与逐跳协议](docs/11-end-to-end-protocols.md) | 一次按键的完整旅程：evdev → libinput → Clutter/Mutter 过滤器 → GNOME Shell 输入法桥 → D-Bus（IBus 总线）→ zbus 引擎 → Unix socket/JSON Server → text-input-v3/wl_keyboard 回应用；每跳的协议、接口签名、字段偏移与实测 trace | 1, 2 |
 
 另有实践性配置笔记：[linux-chinese-pinyin-vim-config.md](linux-chinese-pinyin-vim-config.md)（IBus + Vim 自动切换的入门操作手册）。
 
