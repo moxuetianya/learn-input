@@ -430,7 +430,7 @@ interface org.freedesktop.IBus.Engine {
 }
 ```
 
-**`spawn` 语义（zbus 的默认值是个坑）**：zbus 的接口方法默认 `spawn = true`——**每个收到的 D-Bus 方法调用都 spawn 一个独立 task** 在 tokio 上执行；方法带 `&mut self` 时 zbus 用接口级 `RwLock` 串行化方法体，但多个 task **抢锁顺序不等于消息到达顺序**，于是同一批到达的 press/release 可能以相反顺序被处理和回复。实测并发发两对 `ProcessKeyEvent`，100 轮里 6 轮成对反转；接口加 `spawn = false` 后 0/100（见仓库 `homelab/troubleshooting/xremap-ibus-key-order/` 的排查；这是 IBus + 异步 zbus 组合的通用注意点）。对输入法这种「事件必须按序」的服务，要么 `spawn = false` 严格串行，要么像 Fcitx5 插件那样自己做 FIFO 队列。
+**`spawn` 语义（zbus 的默认值是个坑）**：zbus 的接口方法默认 `spawn = true`——**每个收到的 D-Bus 方法调用都 spawn 一个独立 task** 在 tokio 上执行；方法带 `&mut self` 时 zbus 用接口级 `RwLock` 串行化方法体，但多个 task **抢锁顺序不等于消息到达顺序**，于是同一批到达的 press/release 可能以相反顺序被处理和回复。实测并发发两对 `ProcessKeyEvent`，100 轮里 6 轮成对反转；接口加 `spawn = false` 后 0/100（见仓库 `homelab/troubleshooting/qingjian-ibus-input/` 的排查；这是 IBus + 异步 zbus 组合的通用注意点）。对输入法这种「事件必须按序」的服务，要么 `spawn = false` 严格串行，要么像 Fcitx5 插件那样自己做 FIFO 队列。
 
 ### 7.3 按键翻译（IBus 字段 → 协议内 `KeyEvent`）
 
